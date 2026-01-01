@@ -1,0 +1,9 @@
+Video URL:
+https://kiranti3.github.io/player/?list=https://raw.githubusercontent.com/kiranti3/625eba3e34f7c824/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kiranti3.github.io/player/?list=https://raw.githubusercontent.com/kiranti3/625eba3e34f7c824/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Full]): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ea418a2e0840d2d3_eng_0.ass
+  - eng (English [Forced]): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/727f73ad0f256dbb_eng_1.ass
